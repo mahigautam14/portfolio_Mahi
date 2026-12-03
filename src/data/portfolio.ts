@@ -134,7 +134,7 @@ export const profile = {
   portraitWebp720: '/assets/portrait-720.webp',
   portraitWebp1080: '/assets/portrait-1080.webp',
   portraitFallback: '/assets/portrait.png',
-  metaRow: ['2024 – Present', 'MCA @ NIT Raipur', '3 Originals', '4 Certifications'],
+  metaRow: ['2024 – Present', 'MCA @ NIT Raipur', '5 Originals', '4 Certifications'],
   heroFloatingCards: [
     { title: 'MCA @ NIT Raipur', sub: 'AUG 2024 – PRESENT', pos: 'top-left' },
     { title: 'Mercor AI Certified', sub: 'AI AGENT EVALUATION', pos: 'top-right' },
@@ -155,7 +155,7 @@ export const profile = {
   ],
   screenplayStats: [
     { value: '150+', label: 'DSA SOLVED' },
-    { value: '3', label: 'ORIGINALS' },
+    { value: '5', label: 'ORIGINALS' },
     { value: '4', label: 'CERTS' }
   ]
 };
@@ -220,9 +220,9 @@ export const introSlides: IntroSlide[] = [
   },
   {
     epLabel: 'EPISODE 04 • PROJECTS',
-    title: 'THREE ORIGINALS',
+    title: 'FIVE ORIGINALS',
     line1: 'AskLio AI Chatbot — Groq LLaMA, FastAPI, Real-Time SSE & PostgreSQL',
-    line2: 'GitOrbit GitHub Tracker — Next.js, FastAPI, MongoDB Snapshots & REST API,Wi-Fi CSI Activity Recognition — ESP32 C++, Multi-Threaded Python GUI Logger'
+    line2: 'GitOrbit • Wi-Fi CSI Activity Recognition • Launch Space • Face Unlock System'
   },
   {
     epLabel: 'EPISODE 05 • ACHIEVEMENTS',
@@ -342,11 +342,11 @@ export const seasons: Season[] = [
     id: 's04',
     code: 'SEASON 04',
     tabTitle: 'Building Real Products',
-    tabSubtitle: '3 Originals',
+    tabSubtitle: '5 Originals',
     headline: 'S04 BUILDING REAL PRODUCTS',
-    meta: '2025 – 2026 • 3 Episodes',
+    meta: '2025 – 2026 • 5 Episodes',
     description:
-      'Three Originals — a real-time streaming LLM chatbot, a full-stack GitHub analytics platform, and an ESP32 Wi-Fi CSI human activity sensing pipeline.',
+      'Five Originals — AI chatbot, GitHub analytics, ESP32 Wi-Fi CSI sensing, cloud deployment automation, and machine learning based facial authentication.',
     episodes: [
       {
         ep: 'S04',
@@ -374,6 +374,22 @@ export const seasons: Season[] = [
         summary:
           'Designed an ESP32 Wi-Fi CSI human activity recognition pipeline with a multi-threaded real-time Python GUI logger using NumPy, Pandas, and Matplotlib.',
         tags: ['C++ (ESP32)', 'Python', 'Multi-threading', 'NumPy']
+      },
+      {
+        ep: 'S04',
+        num: 'EPISODE 04',
+        title: 'THE CLOUD ENGINEER (LAUNCH SPACE)',
+        year: '2026',
+        summary: 'Built a cloud deployment platform for GitHub projects using AWS infrastructure and Docker-based application deployment.',
+        tags: ['AWS', 'Docker', 'React', 'DevOps']
+      },
+      {
+        ep: 'S04',
+        num: 'EPISODE 05',
+        title: 'THE ML ENGINEER (FACE UNLOCK)',
+        year: '2026',
+        summary: 'Developed real-time webcam-based facial authentication with OpenCV, Haar Cascade and LBPH recognition.',
+        tags: ['Python', 'OpenCV', 'Haar Cascade', 'LBPH']
       }
     ]
   },
@@ -505,6 +521,59 @@ export const projects: Project[] = [
     accent: '#10b981',
     gradient: 'from-[#064e3b] via-[#091e1a] to-[#09090d]',
     iconType: 'iot'
+  },
+  {
+    id: 'launch-space-deployhub',
+    number: '04',
+    title: 'LAUNCH SPACE',
+    subtitle: 'CLOUD DEPLOYMENT AUTOMATION PLATFORM',
+    tagline: 'AWS • DOCKER • DEVOPS • CLOUD',
+    year: '2026',
+    genres: ['Cloud Computing', 'DevOps', 'Full-Stack'],
+    tech: ['React', 'Vite', 'AWS Lambda', 'AWS EC2', 'Docker', 'API Gateway', 'AWS SSM'],
+    description: 'A cloud deployment platform designed to transform GitHub repositories into running applications using AWS infrastructure and Docker containerization.',
+    bullets: [
+      'Designed automated cloud deployment workflows for GitHub repositories.',
+      'Integrated Docker-based application deployment with AWS infrastructure.',
+      'Used AWS Lambda, API Gateway and SSM for deployment orchestration.'
+    ],
+    keyFeatures: ['GitHub repository deployment', 'Docker containerization', 'AWS deployment orchestration', 'Cloud resource management'],
+    metrics: [
+      { value: 'AWS', label: 'cloud infrastructure' },
+      { value: 'Docker', label: 'containerized deployment' },
+      { value: 'Lambda', label: 'serverless orchestration' },
+      { value: 'EC2', label: 'compute infrastructure' }
+    ],
+    githubUrl: 'https://github.com/mahigautam14/Launch-space',
+    accent: '#38bdf8',
+    gradient: 'from-sky-950 via-slate-900 to-zinc-950',
+    iconType: 'analytics'
+  },
+  {
+    id: 'face-unlock-system',
+    number: '05',
+    title: 'FACE UNLOCK SYSTEM',
+    subtitle: 'MACHINE LEARNING BASED AUTHENTICATION',
+    tagline: 'PYTHON • OPENCV • LBPH • COMPUTER VISION',
+    year: '2026',
+    genres: ['Machine Learning', 'Computer Vision', 'Authentication'],
+    tech: ['Python', 'OpenCV', 'Haar Cascade', 'LBPH', 'NumPy'],
+    description: 'A real-time contactless facial authentication system using OpenCV and webcam feeds for automated user verification.',
+    bullets: [
+      'Developed webcam-based facial authentication, reducing manual login verification time by 60%.',
+      'Implemented Haar Cascade facial region extraction and curated multi-user image datasets, reducing preprocessing false detections by 35% under varied lighting.',
+      'Built a real-time LBPH recognition module achieving 90%+ user verification accuracy with sub-second inference latency.'
+    ],
+    keyFeatures: ['Real-time face detection', 'Contactless user authentication', 'Multi-user image datasets', 'Haar Cascade facial region extraction', 'LBPH facial recognition'],
+    metrics: [
+      { value: '90%+', label: 'verification accuracy' },
+      { value: '60%', label: 'reduced login verification time' },
+      { value: '35%', label: 'reduced false detections' },
+      { value: '<1s', label: 'inference latency' }
+    ],
+    accent: '#a78bfa',
+    gradient: 'from-violet-950 via-slate-900 to-zinc-950',
+    iconType: 'ai'
   }
 ];
 
@@ -564,6 +633,22 @@ export const topPicks: TopPick[] = [
     caption: 'Solved 150+ DSA problems in C++ & Python across LeetCode and GeeksforGeeks.',
     targetSection: 'achievements',
     gradient: 'from-rose-950/80 to-zinc-950'
+  },
+  {
+    rank: 8,
+    kicker: 'CLOUD & DEVOPS',
+    title: 'LAUNCH SPACE',
+    caption: 'AWS cloud deployment automation with Docker and GitHub integration.',
+    targetSection: 'originals',
+    gradient: 'from-sky-950/80 to-zinc-950'
+  },
+  {
+    rank: 9,
+    kicker: 'MACHINE LEARNING',
+    title: 'FACE UNLOCK SYSTEM',
+    caption: 'OpenCV and LBPH real-time facial authentication with 90%+ verification accuracy.',
+    targetSection: 'originals',
+    gradient: 'from-purple-950/80 to-zinc-950'
   }
 ];
 
